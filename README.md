@@ -89,12 +89,7 @@ The long leg performs well (CAGR 16.15%, slightly above the benchmark), but the 
 ## Requirements
 
 ```bash
-pip install numpy pandas matplotlib seaborn yfinance fmfinance quantstats \
-            statsmodels scipy scikit-learn requests beautifulsoup4 openpyxl
-```
-
-```bash
-pip install https://github.com/FraMedda/fmfinance/archive/refs/heads/main.zip
+pip install -r requirements.txt
 ```
 
 Python 3.9+ recommended. Run in Jupyter Notebook or JupyterLab.
