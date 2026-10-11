@@ -62,6 +62,9 @@ K-Means clustering is applied to the matrix of factor loadings (one row per stoc
 | Cluster 1 | 37 stocks | +0.098 | +0.083 | −0.062 | Market-like, no dominant factor |
 | Cluster 2 | 30 stocks | +0.089 | +0.028 | +0.127 | Defensive / Large-cap (staples, utilities, REITs) |
 
+![K-Means clusters (K=3) in the space of the first three PCA loadings.](images/clusters_loadings.png)
+*K-Means clusters (K=3) in the space of the first three PCA loadings.*
+
 ### 5. Long-Short Strategy
 A **long-short strategy** is constructed between the two most contrasting clusters:
 
@@ -83,6 +86,9 @@ Performance is benchmarked against the **S&P 500 index (^GSPC)** and evaluated u
 | ^GSPC (benchmark) | 15.75 | 11.91 | 1.294 | 2.414 | −9.88 |
 
 The long leg performs well (CAGR 16.15%, slightly above the benchmark), but the short leg erodes returns: in a sustained bull market, even defensive stocks delivered positive returns (2.47% CAGR), reducing the strategy's net gain by approximately 3 percentage points annually.
+
+![Out-of-sample cumulative returns 2023–2025: cluster portfolios and long-short strategy vs S&P 500 and Russell 2000.](images/oos_cumulative_returns.png)
+*Out-of-sample cumulative returns 2023–2025: cluster portfolios and long-short strategy vs S&P 500 and Russell 2000.*
 
 ---
 
